@@ -4,6 +4,8 @@ Herramienta web ligera para **crear, rellenar y analizar formularios**: encuesta
 inscripciones a eventos o cualquier cuestionario general. HTML, CSS y JavaScript puros: sin
 dependencias, sin compilación y sin servidor.
 
+**Demo:** https://raulaoa.github.io/IU/
+
 ## Formularios incluidos
 
 | Formulario | Qué recoge |
